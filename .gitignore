@@ -1,0 +1,7 @@
+.env
+.env.local
+node_modules/
+.playwright-mcp/
+.DS_Store
+__pycache__/
+*.pyc
